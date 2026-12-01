@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "公安出入境信息系统运维招投标商机"
+display_name_en: "Police Exit-Entry System Maintenance Tender Search"
+short_description: "搜索公安出入境信息系统运维招中标并标注证据"
+description: "搜索公安出入境信息系统运维公告，区分设备采购和证件制作并保留依据。"
+default_prompt: "使用 $police-exit-entry-system-maintenance-tender 搜索公安出入境信息系统运维招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天公安出入境信息系统运维的招标和中标公告，先展示第一页。"
+  - "查广东近30天公安出入境信息系统运维招标公告，标明公安、系统及运维的匹配依据。"
+  - "核验我提供的公告，区分公安出入境信息系统运维与设备采购或证件制作服务。"
+examples_en:
+  - "Find nationwide police exit-entry information system maintenance tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong police exit-entry information system maintenance tenders with matching evidence."
+  - "Review my notice and distinguish police exit-entry information system maintenance from equipment purchases or document production services."
+interface:
+  display_name: "公安出入境信息系统运维招投标商机"
+  short_description: "搜索公安出入境信息系统运维招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $police-exit-entry-system-maintenance-tender 搜索公安出入境信息系统运维招投标商机，默认合并招标和中标首页并保留原文依据。"
